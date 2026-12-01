@@ -199,11 +199,11 @@ span.highlight {
 
 /* Highlighted publication */
 .publication.highlighted {
-  background-color: #ffffd0;
+  background-color: #fff9ed;
 }
 
 .publication.highlighted:hover {
-  background-color: #ffffc0;
+  background-color: #fff4df;
 }
 
 /* Thumbnail */
